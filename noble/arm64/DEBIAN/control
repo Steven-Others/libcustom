@@ -1,0 +1,8 @@
+Package: offline-toolkit
+Version: 1.0.0-local
+Architecture: arm64
+Maintainer: Custom Build
+Section: utils
+Priority: optional
+Description: Offline bundle: nmap, apparmor, spdlog, fmt, libssl3t64, sdbus-c++
+Depends: libc6, libstdc++6, dbus, systemd
