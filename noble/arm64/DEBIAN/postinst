@@ -1,8 +1,0 @@
-#!/bin/sh
-# 刷新动态链接库缓存
-ldconfig
-# 启用apparmor服务
-systemctl enable --quiet apparmor || true
-# 加载apparmor策略
-apparmor_parser -r /etc/apparmor.d/* 2>/dev/null || true
-exit 0
